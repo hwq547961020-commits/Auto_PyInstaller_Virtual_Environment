@@ -1,4 +1,4 @@
- #注意tkinter和itertools，Python 自带，不用安装
+#注意tkinter和itertools，Python 自带，不用安装
 -----------------------------------------------------------------------------------------------------------------
 #PyInstaller 下定位 exe 目录：只认 sys.executable，不要再用 __file__。
  def get_base_dir():
